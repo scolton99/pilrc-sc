@@ -2,7 +2,7 @@
 
 pkgname='pilrc-sc'
 pkgver='3.2'
-pkgrel='1'
+pkgrel='2'
 pkgdesc='PilRC (Pilot Resource Compiler)'
 arch=('x86_64')
 license=('GPL-2.0-only' 'LGPL-2.1-only' 'GPL-3.0-only' 'LGPL-3.0-only')
@@ -26,7 +26,7 @@ build() {
     '--disable-pilrcui'
   )
 
-  CFLAGS="-std=gnu89"
+  CFLAGS="-std=gnu89 -m32"
 
   CFLAGS="$CFLAGS" \
     ../pilrc-"$pkgver"/unix/configure \
